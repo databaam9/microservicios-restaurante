@@ -7,7 +7,7 @@ import org.springframework.stereotype.Repository;
 
 import java.util.List;
 @Repository
-public interface DeliveryRepository extends JpaRepository<Delivery, Long>{
+public interface DeliveryRepository extends JpaRepository<Delivery, Integer>{
 
     @Query("select d FROM Delivery d where d.apellido=:apellido ")
     List<Delivery> buscarPorApellido(@Param("apellido")String apellido);

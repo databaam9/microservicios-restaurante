@@ -32,7 +32,7 @@ public class DeliveryService {
         return deliveryRepository.findAll();
     }
 
-    public Delivery findById(long deliveryId) {
+    public Delivery findById(Integer deliveryId) {
 
         log.info("Buscando repartidor deliveryId={}", deliveryId);
 
@@ -80,7 +80,7 @@ public class DeliveryService {
         return deliveryGuardado;
     }
 
-    public void delete(long deliveryId) {
+    public void delete(Integer deliveryId) {
 
         log.warn("Eliminando repartidor deliveryId={}", deliveryId);
 

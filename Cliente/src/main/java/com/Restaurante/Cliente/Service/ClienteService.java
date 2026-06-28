@@ -29,7 +29,7 @@ public class ClienteService {
         return clienteRepository.findAll();
     }
 
-    public Cliente findById(long clienteId) {
+    public Cliente findById(Integer clienteId) {
 
         log.info("Buscando cliente clienteId={}", clienteId);
 
@@ -54,7 +54,7 @@ public class ClienteService {
         return clienteGuardado;
     }
 
-    public void delete(long clienteId) {
+    public void delete(Integer clienteId) {
 
         log.warn("Eliminando cliente clienteId={}", clienteId);
 

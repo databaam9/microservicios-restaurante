@@ -25,7 +25,7 @@ public class NotificacionService {
         return notificacionRepository.findAll();
     }
 
-    public Notificacion findById(long notificacionId) {
+    public Notificacion findById(Integer notificacionId) {
 
         log.info("Buscando notificacionId={}", notificacionId);
 
@@ -53,7 +53,7 @@ public class NotificacionService {
         return notificacionGuardada;
     }
 
-    public void delete(long notificacionId) {
+    public void delete(Integer notificacionId) {
 
         log.warn("Eliminando notificación notificacionId={}",
                 notificacionId);

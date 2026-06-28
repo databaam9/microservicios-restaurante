@@ -1,0 +1,646 @@
+2026-06-26 05:35:59 INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 9.0.1.Final
+2026-06-26 05:35:59 INFO  c.R.Menu.service.PlatoServiceTest - Starting PlatoServiceTest using Java 26.0.1 with PID 4520 (started by ca202 in C:\Users\ca202\Desktop\microservicios\Menu)
+2026-06-26 05:35:59 INFO  c.R.Menu.service.PlatoServiceTest - The following 1 profile is active: "dev"
+2026-06-26 05:36:00 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-06-26 05:36:00 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 180 ms. Found 1 JPA repository interface.
+2026-06-26 05:36:01 INFO  org.hibernate.orm.jpa - HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-06-26 05:36:01 INFO  org.hibernate.orm.core - HHH000001: Hibernate ORM core version 7.2.12.Final
+2026-06-26 05:36:02 INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-06-26 05:36:02 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-06-26 05:36:02 INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@1db5de29
+2026-06-26 05:36:02 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-06-26 05:36:02 WARN  org.hibernate.orm.core - HHH000511: The 5.5.5 version for [org.hibernate.dialect.MySQLDialect] is no longer supported, hence certain features may not work properly.The minimum supported version is 8.0.0. Check the community dialects project for available legacy versions.
+2026-06-26 05:36:02 WARN  org.hibernate.orm.deprecation - HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-06-26 05:36:02 INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/db_menu_dev]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 5.5.5
+	Default catalog/schema: db_menu_dev/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-06-26 05:36:02 INFO  org.hibernate.orm.core - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-06-26 05:36:03 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-06-26 05:36:03 WARN  o.s.b.j.a.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-06-26 05:36:03 INFO  c.R.Menu.service.PlatoServiceTest - Started PlatoServiceTest in 4.882 seconds (process running for 6.183)
+2026-06-26 05:36:04 INFO  c.R.Menu.Service.PlatoService - Consultando todos los platos
+2026-06-26 05:36:04 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-06-26 05:36:04 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-06-26 05:36:04 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-06-26 05:36:22 INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 9.0.1.Final
+2026-06-26 05:36:22 INFO  c.R.Menu.service.PlatoServiceTest - Starting PlatoServiceTest using Java 26.0.1 with PID 23128 (started by ca202 in C:\Users\ca202\Desktop\microservicios\Menu)
+2026-06-26 05:36:22 INFO  c.R.Menu.service.PlatoServiceTest - The following 1 profile is active: "dev"
+2026-06-26 05:36:22 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-06-26 05:36:23 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 118 ms. Found 1 JPA repository interface.
+2026-06-26 05:36:23 INFO  org.hibernate.orm.jpa - HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-06-26 05:36:24 INFO  org.hibernate.orm.core - HHH000001: Hibernate ORM core version 7.2.12.Final
+2026-06-26 05:36:24 INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-06-26 05:36:24 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-06-26 05:36:24 INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@758655a9
+2026-06-26 05:36:24 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-06-26 05:36:24 WARN  org.hibernate.orm.core - HHH000511: The 5.5.5 version for [org.hibernate.dialect.MySQLDialect] is no longer supported, hence certain features may not work properly.The minimum supported version is 8.0.0. Check the community dialects project for available legacy versions.
+2026-06-26 05:36:24 WARN  org.hibernate.orm.deprecation - HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-06-26 05:36:24 INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/db_menu_dev]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 5.5.5
+	Default catalog/schema: db_menu_dev/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-06-26 05:36:24 INFO  org.hibernate.orm.core - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-06-26 05:36:25 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-06-26 05:36:25 WARN  o.s.b.j.a.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-06-26 05:36:25 INFO  c.R.Menu.service.PlatoServiceTest - Started PlatoServiceTest in 4.003 seconds (process running for 5.098)
+2026-06-26 05:36:25 INFO  c.R.Menu.Service.PlatoService - Buscando plato platoId=1
+2026-06-26 05:36:25 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-06-26 05:36:25 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-06-26 05:36:26 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-06-26 05:36:35 INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 9.0.1.Final
+2026-06-26 05:36:35 INFO  c.R.Menu.service.PlatoServiceTest - Starting PlatoServiceTest using Java 26.0.1 with PID 24068 (started by ca202 in C:\Users\ca202\Desktop\microservicios\Menu)
+2026-06-26 05:36:35 INFO  c.R.Menu.service.PlatoServiceTest - The following 1 profile is active: "dev"
+2026-06-26 05:36:36 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-06-26 05:36:36 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 131 ms. Found 1 JPA repository interface.
+2026-06-26 05:36:37 INFO  org.hibernate.orm.jpa - HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-06-26 05:36:37 INFO  org.hibernate.orm.core - HHH000001: Hibernate ORM core version 7.2.12.Final
+2026-06-26 05:36:37 INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-06-26 05:36:37 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-06-26 05:36:37 INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@68722de3
+2026-06-26 05:36:37 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-06-26 05:36:37 WARN  org.hibernate.orm.core - HHH000511: The 5.5.5 version for [org.hibernate.dialect.MySQLDialect] is no longer supported, hence certain features may not work properly.The minimum supported version is 8.0.0. Check the community dialects project for available legacy versions.
+2026-06-26 05:36:37 WARN  org.hibernate.orm.deprecation - HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-06-26 05:36:37 INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/db_menu_dev]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 5.5.5
+	Default catalog/schema: db_menu_dev/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-06-26 05:36:38 INFO  org.hibernate.orm.core - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-06-26 05:36:38 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-06-26 05:36:38 WARN  o.s.b.j.a.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-06-26 05:36:39 INFO  c.R.Menu.service.PlatoServiceTest - Started PlatoServiceTest in 4.026 seconds (process running for 5.118)
+2026-06-26 05:36:39 INFO  c.R.Menu.Service.PlatoService - Registrando plato nombre=Completo Italiano
+2026-06-26 05:36:39 INFO  c.R.Menu.Service.PlatoService - Plato creado platoId=1 nombre=Completo Italiano
+2026-06-26 05:36:39 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-06-26 05:36:39 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-06-26 05:36:39 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-06-26 05:36:47 INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 9.0.1.Final
+2026-06-26 05:36:47 INFO  c.R.Menu.service.PlatoServiceTest - Starting PlatoServiceTest using Java 26.0.1 with PID 24344 (started by ca202 in C:\Users\ca202\Desktop\microservicios\Menu)
+2026-06-26 05:36:47 INFO  c.R.Menu.service.PlatoServiceTest - The following 1 profile is active: "dev"
+2026-06-26 05:36:48 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-06-26 05:36:48 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 119 ms. Found 1 JPA repository interface.
+2026-06-26 05:36:49 INFO  org.hibernate.orm.jpa - HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-06-26 05:36:49 INFO  org.hibernate.orm.core - HHH000001: Hibernate ORM core version 7.2.12.Final
+2026-06-26 05:36:49 INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-06-26 05:36:49 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-06-26 05:36:50 INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@68722de3
+2026-06-26 05:36:50 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-06-26 05:36:50 WARN  org.hibernate.orm.core - HHH000511: The 5.5.5 version for [org.hibernate.dialect.MySQLDialect] is no longer supported, hence certain features may not work properly.The minimum supported version is 8.0.0. Check the community dialects project for available legacy versions.
+2026-06-26 05:36:50 WARN  org.hibernate.orm.deprecation - HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-06-26 05:36:50 INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/db_menu_dev]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 5.5.5
+	Default catalog/schema: db_menu_dev/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-06-26 05:36:50 INFO  org.hibernate.orm.core - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-06-26 05:36:50 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-06-26 05:36:51 WARN  o.s.b.j.a.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-06-26 05:36:51 INFO  c.R.Menu.service.PlatoServiceTest - Started PlatoServiceTest in 3.896 seconds (process running for 5.0)
+2026-06-26 05:36:51 WARN  c.R.Menu.Service.PlatoService - Eliminando plato platoId=1
+2026-06-26 05:36:51 INFO  c.R.Menu.Service.PlatoService - Plato eliminado platoId=1
+2026-06-26 05:36:51 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-06-26 05:36:51 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-06-26 05:36:51 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-06-27 07:18:43 INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 9.0.1.Final
+2026-06-27 07:18:43 INFO  c.R.Menu.MenuApplicationTests - Starting MenuApplicationTests using Java 21.0.8 with PID 19516 (started by ca202 in C:\Users\ca202\Desktop\microservicios\Menu)
+2026-06-27 07:18:43 INFO  c.R.Menu.MenuApplicationTests - The following 1 profile is active: "dev"
+2026-06-27 07:18:44 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-06-27 07:18:44 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 142 ms. Found 1 JPA repository interface.
+2026-06-27 07:18:44 INFO  o.s.cloud.context.scope.GenericScope - BeanFactory id=b460dc84-c70b-3fe3-87a6-6e4542061188
+2026-06-27 07:18:45 INFO  org.hibernate.orm.jpa - HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-06-27 07:18:45 INFO  org.hibernate.orm.core - HHH000001: Hibernate ORM core version 7.2.12.Final
+2026-06-27 07:18:45 INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-06-27 07:18:45 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-06-27 07:18:45 INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@1885905b
+2026-06-27 07:18:45 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-06-27 07:18:45 WARN  org.hibernate.orm.core - HHH000511: The 5.5.5 version for [org.hibernate.dialect.MySQLDialect] is no longer supported, hence certain features may not work properly.The minimum supported version is 8.0.0. Check the community dialects project for available legacy versions.
+2026-06-27 07:18:45 WARN  org.hibernate.orm.deprecation - HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-06-27 07:18:45 INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/db_menu_dev]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 5.5.5
+	Default catalog/schema: db_menu_dev/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-06-27 07:18:46 INFO  org.hibernate.orm.core - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-06-27 07:18:47 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-06-27 07:18:47 INFO  o.s.d.j.r.q.QueryEnhancerFactories - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-06-27 07:18:47 WARN  o.s.b.j.a.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-06-27 07:18:48 INFO  o.s.c.n.e.c.DiscoveryClientOptionalArgsConfiguration - Eureka HTTP Client uses RestClient.
+2026-06-27 07:18:48 WARN  o.s.c.l.c.LoadBalancerCacheAutoConfiguration$LoadBalancerCaffeineWarnLogger - Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2026-06-27 07:18:48 INFO  o.s.c.n.eureka.InstanceInfoFactory - Setting initial instance status as: STARTING
+2026-06-27 07:18:48 INFO  c.netflix.discovery.DiscoveryClient - Initializing Eureka in region us-east-1
+2026-06-27 07:18:48 INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-06-27 07:18:48 INFO  c.netflix.discovery.DiscoveryClient - Disable delta property : false
+2026-06-27 07:18:48 INFO  c.netflix.discovery.DiscoveryClient - Single vip registry refresh property : null
+2026-06-27 07:18:48 INFO  c.netflix.discovery.DiscoveryClient - Force full registry fetch : false
+2026-06-27 07:18:48 INFO  c.netflix.discovery.DiscoveryClient - Application is null : false
+2026-06-27 07:18:48 INFO  c.netflix.discovery.DiscoveryClient - Registered Applications size is zero : true
+2026-06-27 07:18:48 INFO  c.netflix.discovery.DiscoveryClient - Application version is -1: true
+2026-06-27 07:18:48 INFO  c.netflix.discovery.DiscoveryClient - Getting all instance registry info from the eureka server
+2026-06-27 07:18:48 INFO  c.netflix.discovery.DiscoveryClient - The response status is 200
+2026-06-27 07:18:48 INFO  c.netflix.discovery.DiscoveryClient - Starting heartbeat executor: renew interval is: 30
+2026-06-27 07:18:48 INFO  c.n.discovery.InstanceInfoReplicator - InstanceInfoReplicator onDemand update allowed rate per min is 4
+2026-06-27 07:18:48 INFO  c.netflix.discovery.DiscoveryClient - Discovery Client initialized at timestamp 1782559128888 with initial instances count: 1
+2026-06-27 07:18:48 INFO  o.s.c.n.e.s.EurekaServiceRegistry - Registering application MS-MENU with eureka with status UP
+2026-06-27 07:18:48 INFO  c.netflix.discovery.DiscoveryClient - Saw local status change event StatusChangeEvent [timestamp=1782559128893, current=UP, previous=STARTING]
+2026-06-27 07:18:48 INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_MS-MENU/Carlos:ms-menu:8082: registering service...
+2026-06-27 07:18:48 INFO  c.R.Menu.MenuApplicationTests - Started MenuApplicationTests in 5.885 seconds (process running for 7.107)
+2026-06-27 07:18:49 INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_MS-MENU/Carlos:ms-menu:8082 - registration status: 204
+2026-06-27 07:18:49 INFO  o.s.t.c.s.AnnotationConfigContextLoaderUtils - Could not detect default configuration classes for test class [com.Restaurante.Menu.service.PlatoServiceTest]: PlatoServiceTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-06-27 07:18:49 INFO  o.s.b.t.c.SpringBootTestContextBootstrapper - Found @SpringBootConfiguration com.Restaurante.Menu.MenuApplication for test class com.Restaurante.Menu.service.PlatoServiceTest
+2026-06-27 07:18:49 INFO  o.s.t.c.s.AnnotationConfigContextLoaderUtils - Could not detect default configuration classes for test class [com.Restaurante.Menu.service.PlatoServiceTest]: PlatoServiceTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-06-27 07:18:49 INFO  o.s.b.t.c.SpringBootTestContextBootstrapper - Found @SpringBootConfiguration com.Restaurante.Menu.MenuApplication for test class com.Restaurante.Menu.service.PlatoServiceTest
+2026-06-27 07:18:49 INFO  o.s.c.n.e.s.EurekaServiceRegistry - Unregistering application MS-MENU with eureka with status DOWN
+2026-06-27 07:18:49 INFO  c.netflix.discovery.DiscoveryClient - Saw local status change event StatusChangeEvent [timestamp=1782559129354, current=DOWN, previous=UP]
+2026-06-27 07:18:49 INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_MS-MENU/Carlos:ms-menu:8082: registering service...
+2026-06-27 07:18:49 INFO  c.R.Menu.service.PlatoServiceTest - Starting PlatoServiceTest using Java 21.0.8 with PID 19516 (started by ca202 in C:\Users\ca202\Desktop\microservicios\Menu)
+2026-06-27 07:18:49 INFO  c.R.Menu.service.PlatoServiceTest - The following 1 profile is active: "dev"
+2026-06-27 07:18:49 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-06-27 07:18:49 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 5 ms. Found 1 JPA repository interface.
+2026-06-27 07:18:49 INFO  o.s.cloud.context.scope.GenericScope - BeanFactory id=b460dc84-c70b-3fe3-87a6-6e4542061188
+2026-06-27 07:18:50 INFO  org.hibernate.orm.jpa - HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-06-27 07:18:50 INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-06-27 07:18:50 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Starting...
+2026-06-27 07:18:50 INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-2 - Added connection com.mysql.cj.jdbc.ConnectionImpl@6112390a
+2026-06-27 07:18:50 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Start completed.
+2026-06-27 07:18:50 WARN  org.hibernate.orm.core - HHH000511: The 5.5.5 version for [org.hibernate.dialect.MySQLDialect] is no longer supported, hence certain features may not work properly.The minimum supported version is 8.0.0. Check the community dialects project for available legacy versions.
+2026-06-27 07:18:50 WARN  org.hibernate.orm.deprecation - HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-06-27 07:18:50 INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/db_menu_dev]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 5.5.5
+	Default catalog/schema: db_menu_dev/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-06-27 07:18:50 INFO  org.hibernate.orm.core - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-06-27 07:18:50 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-06-27 07:18:50 WARN  o.s.b.j.a.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-06-27 07:18:50 INFO  o.s.c.n.e.c.DiscoveryClientOptionalArgsConfiguration - Eureka HTTP Client uses RestClient.
+2026-06-27 07:18:50 WARN  o.s.c.l.c.LoadBalancerCacheAutoConfiguration$LoadBalancerCaffeineWarnLogger - Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2026-06-27 07:18:50 INFO  o.s.c.n.eureka.InstanceInfoFactory - Setting initial instance status as: STARTING
+2026-06-27 07:18:50 INFO  c.netflix.discovery.DiscoveryClient - Initializing Eureka in region us-east-1
+2026-06-27 07:18:50 INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-06-27 07:18:50 INFO  c.netflix.discovery.DiscoveryClient - Disable delta property : false
+2026-06-27 07:18:50 INFO  c.netflix.discovery.DiscoveryClient - Single vip registry refresh property : null
+2026-06-27 07:18:50 INFO  c.netflix.discovery.DiscoveryClient - Force full registry fetch : false
+2026-06-27 07:18:50 INFO  c.netflix.discovery.DiscoveryClient - Application is null : false
+2026-06-27 07:18:50 INFO  c.netflix.discovery.DiscoveryClient - Registered Applications size is zero : true
+2026-06-27 07:18:50 INFO  c.netflix.discovery.DiscoveryClient - Application version is -1: true
+2026-06-27 07:18:50 INFO  c.netflix.discovery.DiscoveryClient - Getting all instance registry info from the eureka server
+2026-06-27 07:18:50 INFO  c.netflix.discovery.DiscoveryClient - The response status is 200
+2026-06-27 07:18:50 INFO  c.netflix.discovery.DiscoveryClient - Starting heartbeat executor: renew interval is: 30
+2026-06-27 07:18:50 INFO  c.n.discovery.InstanceInfoReplicator - InstanceInfoReplicator onDemand update allowed rate per min is 4
+2026-06-27 07:18:50 INFO  c.netflix.discovery.DiscoveryClient - Discovery Client initialized at timestamp 1782559130618 with initial instances count: 1
+2026-06-27 07:18:50 INFO  o.s.c.n.e.s.EurekaServiceRegistry - Registering application MS-MENU with eureka with status UP
+2026-06-27 07:18:50 INFO  c.netflix.discovery.DiscoveryClient - Saw local status change event StatusChangeEvent [timestamp=1782559130620, current=UP, previous=STARTING]
+2026-06-27 07:18:50 INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_MS-MENU/Carlos:ms-menu:8082: registering service...
+2026-06-27 07:18:50 INFO  c.R.Menu.service.PlatoServiceTest - Started PlatoServiceTest in 1.266 seconds (process running for 8.826)
+2026-06-27 07:18:50 INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_MS-MENU/Carlos:ms-menu:8082 - registration status: 204
+2026-06-27 07:18:50 INFO  c.R.Menu.Service.PlatoService - Consultando todos los platos
+2026-06-27 07:18:50 INFO  c.R.Menu.Service.PlatoService - Registrando plato nombre=Completo Italiano
+2026-06-27 07:18:50 INFO  c.R.Menu.Service.PlatoService - Plato creado platoId=1 nombre=Completo Italiano
+2026-06-27 07:18:50 INFO  c.R.Menu.Service.PlatoService - Buscando plato platoId=1
+2026-06-27 07:18:50 WARN  c.R.Menu.Service.PlatoService - Eliminando plato platoId=1
+2026-06-27 07:18:50 INFO  c.R.Menu.Service.PlatoService - Plato eliminado platoId=1
+2026-06-27 07:18:50 INFO  o.s.c.n.e.s.EurekaServiceRegistry - Unregistering application MS-MENU with eureka with status DOWN
+2026-06-27 07:18:50 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-06-27 07:18:50 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-06-27 07:18:50 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-06-27 07:18:50 INFO  c.netflix.discovery.DiscoveryClient - Shutting down DiscoveryClient ...
+2026-06-27 07:18:53 INFO  c.netflix.discovery.DiscoveryClient - Unregistering ...
+2026-06-27 07:18:53 INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_MS-MENU/Carlos:ms-menu:8082 - deregister  status: 200
+2026-06-27 07:18:53 INFO  c.netflix.discovery.DiscoveryClient - Completed shut down of DiscoveryClient
+2026-06-27 07:18:53 INFO  o.s.c.n.e.s.EurekaServiceRegistry - Unregistering application MS-MENU with eureka with status DOWN
+2026-06-27 07:18:53 INFO  c.netflix.discovery.DiscoveryClient - Saw local status change event StatusChangeEvent [timestamp=1782559133838, current=DOWN, previous=UP]
+2026-06-27 07:18:53 INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_MS-MENU/Carlos:ms-menu:8082: registering service...
+2026-06-27 07:18:53 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-06-27 07:18:53 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Shutdown initiated...
+2026-06-27 07:18:53 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Shutdown completed.
+2026-06-27 07:18:53 INFO  c.netflix.discovery.DiscoveryClient - Shutting down DiscoveryClient ...
+2026-06-27 07:18:53 INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_MS-MENU/Carlos:ms-menu:8082 - registration status: 204
+2026-06-27 07:18:53 INFO  c.netflix.discovery.DiscoveryClient - Unregistering ...
+2026-06-27 07:18:53 INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_MS-MENU/Carlos:ms-menu:8082 - deregister  status: 200
+2026-06-27 07:18:53 INFO  c.netflix.discovery.DiscoveryClient - Completed shut down of DiscoveryClient
+2026-06-27 22:11:35 INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 9.0.1.Final
+2026-06-27 22:11:35 INFO  c.R.Menu.service.PlatoServiceTest - Starting PlatoServiceTest using Java 26.0.1 with PID 22816 (started by ca202 in C:\Users\ca202\Desktop\microservicios\Menu)
+2026-06-27 22:11:35 INFO  c.R.Menu.service.PlatoServiceTest - The following 1 profile is active: "test"
+2026-06-27 22:11:37 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-06-27 22:11:37 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 172 ms. Found 1 JPA repository interface.
+2026-06-27 22:11:37 INFO  o.s.cloud.context.scope.GenericScope - BeanFactory id=b460dc84-c70b-3fe3-87a6-6e4542061188
+2026-06-27 22:11:39 INFO  org.hibernate.orm.jpa - HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-06-27 22:11:39 INFO  org.hibernate.orm.core - HHH000001: Hibernate ORM core version 7.2.12.Final
+2026-06-27 22:11:39 INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-06-27 22:11:39 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-06-27 22:11:39 INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@578781f7
+2026-06-27 22:11:39 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-06-27 22:11:40 WARN  org.hibernate.orm.core - HHH000511: The 5.5.5 version for [org.hibernate.dialect.MySQLDialect] is no longer supported, hence certain features may not work properly.The minimum supported version is 8.0.0. Check the community dialects project for available legacy versions.
+2026-06-27 22:11:40 WARN  org.hibernate.orm.deprecation - HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-06-27 22:11:40 INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/db_menu_test]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 5.5.5
+	Default catalog/schema: db_menu_test/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-06-27 22:11:40 INFO  org.hibernate.orm.core - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-06-27 22:11:41 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-06-27 22:11:41 WARN  o.s.b.j.a.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-06-27 22:11:42 INFO  o.s.c.n.e.c.DiscoveryClientOptionalArgsConfiguration - Eureka HTTP Client uses RestClient.
+2026-06-27 22:11:42 WARN  o.s.c.l.c.LoadBalancerCacheAutoConfiguration$LoadBalancerCaffeineWarnLogger - Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2026-06-27 22:11:42 INFO  o.s.c.n.eureka.InstanceInfoFactory - Setting initial instance status as: STARTING
+2026-06-27 22:11:42 INFO  c.netflix.discovery.DiscoveryClient - Initializing Eureka in region us-east-1
+2026-06-27 22:11:42 INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-06-27 22:11:42 INFO  c.netflix.discovery.DiscoveryClient - Disable delta property : false
+2026-06-27 22:11:42 INFO  c.netflix.discovery.DiscoveryClient - Single vip registry refresh property : null
+2026-06-27 22:11:42 INFO  c.netflix.discovery.DiscoveryClient - Force full registry fetch : false
+2026-06-27 22:11:42 INFO  c.netflix.discovery.DiscoveryClient - Application is null : false
+2026-06-27 22:11:42 INFO  c.netflix.discovery.DiscoveryClient - Registered Applications size is zero : true
+2026-06-27 22:11:42 INFO  c.netflix.discovery.DiscoveryClient - Application version is -1: true
+2026-06-27 22:11:42 INFO  c.netflix.discovery.DiscoveryClient - Getting all instance registry info from the eureka server
+2026-06-27 22:11:42 INFO  c.netflix.discovery.DiscoveryClient - The response status is 200
+2026-06-27 22:11:42 INFO  c.netflix.discovery.DiscoveryClient - Starting heartbeat executor: renew interval is: 30
+2026-06-27 22:11:42 INFO  c.n.discovery.InstanceInfoReplicator - InstanceInfoReplicator onDemand update allowed rate per min is 4
+2026-06-27 22:11:42 INFO  c.netflix.discovery.DiscoveryClient - Discovery Client initialized at timestamp 1782612702877 with initial instances count: 7
+2026-06-27 22:11:42 INFO  o.s.c.n.e.s.EurekaServiceRegistry - Registering application MS-MENU with eureka with status UP
+2026-06-27 22:11:42 INFO  c.netflix.discovery.DiscoveryClient - Saw local status change event StatusChangeEvent [timestamp=1782612702884, current=UP, previous=STARTING]
+2026-06-27 22:11:42 INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_MS-MENU/Carlos:ms-menu:8082: registering service...
+2026-06-27 22:11:42 INFO  c.R.Menu.service.PlatoServiceTest - Started PlatoServiceTest in 7.413 seconds (process running for 10.069)
+2026-06-27 22:11:42 INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_MS-MENU/Carlos:ms-menu:8082 - registration status: 204
+2026-06-27 22:11:43 INFO  c.R.Menu.Service.PlatoService - Consultando todos los platos
+2026-06-27 22:11:43 INFO  o.s.c.n.e.s.EurekaServiceRegistry - Unregistering application MS-MENU with eureka with status DOWN
+2026-06-27 22:11:43 INFO  c.netflix.discovery.DiscoveryClient - Saw local status change event StatusChangeEvent [timestamp=1782612703054, current=DOWN, previous=UP]
+2026-06-27 22:11:43 INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_MS-MENU/Carlos:ms-menu:8082: registering service...
+2026-06-27 22:11:43 INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_MS-MENU/Carlos:ms-menu:8082 - registration status: 204
+2026-06-27 22:11:43 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-06-27 22:11:43 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-06-27 22:11:43 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-06-27 22:11:43 INFO  c.netflix.discovery.DiscoveryClient - Shutting down DiscoveryClient ...
+2026-06-27 22:11:46 INFO  c.netflix.discovery.DiscoveryClient - Unregistering ...
+2026-06-27 22:11:46 INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_MS-MENU/Carlos:ms-menu:8082 - deregister  status: 200
+2026-06-27 22:11:46 INFO  c.netflix.discovery.DiscoveryClient - Completed shut down of DiscoveryClient
+2026-06-27 22:11:50 INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 9.0.1.Final
+2026-06-27 22:11:50 INFO  c.R.Menu.service.PlatoServiceTest - Starting PlatoServiceTest using Java 26.0.1 with PID 23592 (started by ca202 in C:\Users\ca202\Desktop\microservicios\Menu)
+2026-06-27 22:11:50 INFO  c.R.Menu.service.PlatoServiceTest - The following 1 profile is active: "test"
+2026-06-27 22:11:51 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-06-27 22:11:52 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 171 ms. Found 1 JPA repository interface.
+2026-06-27 22:11:52 INFO  o.s.cloud.context.scope.GenericScope - BeanFactory id=b460dc84-c70b-3fe3-87a6-6e4542061188
+2026-06-27 22:11:53 INFO  org.hibernate.orm.jpa - HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-06-27 22:11:53 INFO  org.hibernate.orm.core - HHH000001: Hibernate ORM core version 7.2.12.Final
+2026-06-27 22:11:54 INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-06-27 22:11:54 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-06-27 22:11:54 INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@578781f7
+2026-06-27 22:11:54 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-06-27 22:11:54 WARN  org.hibernate.orm.core - HHH000511: The 5.5.5 version for [org.hibernate.dialect.MySQLDialect] is no longer supported, hence certain features may not work properly.The minimum supported version is 8.0.0. Check the community dialects project for available legacy versions.
+2026-06-27 22:11:54 WARN  org.hibernate.orm.deprecation - HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-06-27 22:11:54 INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/db_menu_test]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 5.5.5
+	Default catalog/schema: db_menu_test/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-06-27 22:11:55 INFO  org.hibernate.orm.core - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-06-27 22:11:55 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-06-27 22:11:55 WARN  o.s.b.j.a.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-06-27 22:11:56 INFO  o.s.c.n.e.c.DiscoveryClientOptionalArgsConfiguration - Eureka HTTP Client uses RestClient.
+2026-06-27 22:11:56 WARN  o.s.c.l.c.LoadBalancerCacheAutoConfiguration$LoadBalancerCaffeineWarnLogger - Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2026-06-27 22:11:56 INFO  o.s.c.n.eureka.InstanceInfoFactory - Setting initial instance status as: STARTING
+2026-06-27 22:11:56 INFO  c.netflix.discovery.DiscoveryClient - Initializing Eureka in region us-east-1
+2026-06-27 22:11:56 INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-06-27 22:11:56 INFO  c.netflix.discovery.DiscoveryClient - Disable delta property : false
+2026-06-27 22:11:56 INFO  c.netflix.discovery.DiscoveryClient - Single vip registry refresh property : null
+2026-06-27 22:11:56 INFO  c.netflix.discovery.DiscoveryClient - Force full registry fetch : false
+2026-06-27 22:11:56 INFO  c.netflix.discovery.DiscoveryClient - Application is null : false
+2026-06-27 22:11:56 INFO  c.netflix.discovery.DiscoveryClient - Registered Applications size is zero : true
+2026-06-27 22:11:56 INFO  c.netflix.discovery.DiscoveryClient - Application version is -1: true
+2026-06-27 22:11:56 INFO  c.netflix.discovery.DiscoveryClient - Getting all instance registry info from the eureka server
+2026-06-27 22:11:56 INFO  c.netflix.discovery.DiscoveryClient - The response status is 200
+2026-06-27 22:11:56 INFO  c.netflix.discovery.DiscoveryClient - Starting heartbeat executor: renew interval is: 30
+2026-06-27 22:11:56 INFO  c.n.discovery.InstanceInfoReplicator - InstanceInfoReplicator onDemand update allowed rate per min is 4
+2026-06-27 22:11:56 INFO  c.netflix.discovery.DiscoveryClient - Discovery Client initialized at timestamp 1782612716936 with initial instances count: 7
+2026-06-27 22:11:56 INFO  o.s.c.n.e.s.EurekaServiceRegistry - Registering application MS-MENU with eureka with status UP
+2026-06-27 22:11:56 INFO  c.netflix.discovery.DiscoveryClient - Saw local status change event StatusChangeEvent [timestamp=1782612716946, current=UP, previous=STARTING]
+2026-06-27 22:11:56 INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_MS-MENU/Carlos:ms-menu:8082: registering service...
+2026-06-27 22:11:56 INFO  c.R.Menu.service.PlatoServiceTest - Started PlatoServiceTest in 6.58 seconds (process running for 8.481)
+2026-06-27 22:11:57 INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_MS-MENU/Carlos:ms-menu:8082 - registration status: 204
+2026-06-27 22:11:57 INFO  c.R.Menu.Service.PlatoService - Buscando plato platoId=1
+2026-06-27 22:11:57 INFO  o.s.c.n.e.s.EurekaServiceRegistry - Unregistering application MS-MENU with eureka with status DOWN
+2026-06-27 22:11:57 INFO  c.netflix.discovery.DiscoveryClient - Saw local status change event StatusChangeEvent [timestamp=1782612717112, current=DOWN, previous=UP]
+2026-06-27 22:11:57 INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_MS-MENU/Carlos:ms-menu:8082: registering service...
+2026-06-27 22:11:57 INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_MS-MENU/Carlos:ms-menu:8082 - registration status: 204
+2026-06-27 22:11:57 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-06-27 22:11:57 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-06-27 22:11:57 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-06-27 22:11:57 INFO  c.netflix.discovery.DiscoveryClient - Shutting down DiscoveryClient ...
+2026-06-27 22:12:00 INFO  c.netflix.discovery.DiscoveryClient - Unregistering ...
+2026-06-27 22:12:00 INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_MS-MENU/Carlos:ms-menu:8082 - deregister  status: 200
+2026-06-27 22:12:00 INFO  c.netflix.discovery.DiscoveryClient - Completed shut down of DiscoveryClient
+2026-06-27 22:12:10 INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 9.0.1.Final
+2026-06-27 22:12:10 INFO  c.R.Menu.service.PlatoServiceTest - Starting PlatoServiceTest using Java 26.0.1 with PID 28864 (started by ca202 in C:\Users\ca202\Desktop\microservicios\Menu)
+2026-06-27 22:12:10 INFO  c.R.Menu.service.PlatoServiceTest - The following 1 profile is active: "test"
+2026-06-27 22:12:11 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-06-27 22:12:11 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 150 ms. Found 1 JPA repository interface.
+2026-06-27 22:12:12 INFO  o.s.cloud.context.scope.GenericScope - BeanFactory id=b460dc84-c70b-3fe3-87a6-6e4542061188
+2026-06-27 22:12:13 INFO  org.hibernate.orm.jpa - HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-06-27 22:12:13 INFO  org.hibernate.orm.core - HHH000001: Hibernate ORM core version 7.2.12.Final
+2026-06-27 22:12:14 INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-06-27 22:12:14 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-06-27 22:12:14 INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@578781f7
+2026-06-27 22:12:14 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-06-27 22:12:14 WARN  org.hibernate.orm.core - HHH000511: The 5.5.5 version for [org.hibernate.dialect.MySQLDialect] is no longer supported, hence certain features may not work properly.The minimum supported version is 8.0.0. Check the community dialects project for available legacy versions.
+2026-06-27 22:12:14 WARN  org.hibernate.orm.deprecation - HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-06-27 22:12:14 INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/db_menu_test]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 5.5.5
+	Default catalog/schema: db_menu_test/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-06-27 22:12:15 INFO  org.hibernate.orm.core - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-06-27 22:12:15 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-06-27 22:12:15 WARN  o.s.b.j.a.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-06-27 22:12:16 INFO  o.s.c.n.e.c.DiscoveryClientOptionalArgsConfiguration - Eureka HTTP Client uses RestClient.
+2026-06-27 22:12:16 WARN  o.s.c.l.c.LoadBalancerCacheAutoConfiguration$LoadBalancerCaffeineWarnLogger - Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2026-06-27 22:12:16 INFO  o.s.c.n.eureka.InstanceInfoFactory - Setting initial instance status as: STARTING
+2026-06-27 22:12:16 INFO  c.netflix.discovery.DiscoveryClient - Initializing Eureka in region us-east-1
+2026-06-27 22:12:16 INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-06-27 22:12:16 INFO  c.netflix.discovery.DiscoveryClient - Disable delta property : false
+2026-06-27 22:12:16 INFO  c.netflix.discovery.DiscoveryClient - Single vip registry refresh property : null
+2026-06-27 22:12:16 INFO  c.netflix.discovery.DiscoveryClient - Force full registry fetch : false
+2026-06-27 22:12:16 INFO  c.netflix.discovery.DiscoveryClient - Application is null : false
+2026-06-27 22:12:16 INFO  c.netflix.discovery.DiscoveryClient - Registered Applications size is zero : true
+2026-06-27 22:12:16 INFO  c.netflix.discovery.DiscoveryClient - Application version is -1: true
+2026-06-27 22:12:16 INFO  c.netflix.discovery.DiscoveryClient - Getting all instance registry info from the eureka server
+2026-06-27 22:12:17 INFO  c.netflix.discovery.DiscoveryClient - The response status is 200
+2026-06-27 22:12:17 INFO  c.netflix.discovery.DiscoveryClient - Starting heartbeat executor: renew interval is: 30
+2026-06-27 22:12:17 INFO  c.n.discovery.InstanceInfoReplicator - InstanceInfoReplicator onDemand update allowed rate per min is 4
+2026-06-27 22:12:17 INFO  c.netflix.discovery.DiscoveryClient - Discovery Client initialized at timestamp 1782612737569 with initial instances count: 6
+2026-06-27 22:12:17 INFO  o.s.c.n.e.s.EurekaServiceRegistry - Registering application MS-MENU with eureka with status UP
+2026-06-27 22:12:17 INFO  c.netflix.discovery.DiscoveryClient - Saw local status change event StatusChangeEvent [timestamp=1782612737577, current=UP, previous=STARTING]
+2026-06-27 22:12:17 INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_MS-MENU/Carlos:ms-menu:8082: registering service...
+2026-06-27 22:12:17 INFO  c.R.Menu.service.PlatoServiceTest - Started PlatoServiceTest in 7.527 seconds (process running for 10.662)
+2026-06-27 22:12:17 INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_MS-MENU/Carlos:ms-menu:8082 - registration status: 204
+2026-06-27 22:12:17 INFO  c.R.Menu.Service.PlatoService - Registrando plato nombre=Completo Italiano
+2026-06-27 22:12:17 INFO  c.R.Menu.Service.PlatoService - Plato creado platoId=1 nombre=Completo Italiano
+2026-06-27 22:12:17 INFO  o.s.c.n.e.s.EurekaServiceRegistry - Unregistering application MS-MENU with eureka with status DOWN
+2026-06-27 22:12:17 INFO  c.netflix.discovery.DiscoveryClient - Saw local status change event StatusChangeEvent [timestamp=1782612737762, current=DOWN, previous=UP]
+2026-06-27 22:12:17 INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_MS-MENU/Carlos:ms-menu:8082: registering service...
+2026-06-27 22:12:17 INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_MS-MENU/Carlos:ms-menu:8082 - registration status: 204
+2026-06-27 22:12:17 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-06-27 22:12:17 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-06-27 22:12:17 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-06-27 22:12:17 INFO  c.netflix.discovery.DiscoveryClient - Shutting down DiscoveryClient ...
+2026-06-27 22:12:20 INFO  c.netflix.discovery.DiscoveryClient - Unregistering ...
+2026-06-27 22:12:20 INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_MS-MENU/Carlos:ms-menu:8082 - deregister  status: 200
+2026-06-27 22:12:20 INFO  c.netflix.discovery.DiscoveryClient - Completed shut down of DiscoveryClient
+2026-06-27 22:12:27 INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 9.0.1.Final
+2026-06-27 22:12:27 INFO  c.R.Menu.service.PlatoServiceTest - Starting PlatoServiceTest using Java 26.0.1 with PID 29072 (started by ca202 in C:\Users\ca202\Desktop\microservicios\Menu)
+2026-06-27 22:12:27 INFO  c.R.Menu.service.PlatoServiceTest - The following 1 profile is active: "test"
+2026-06-27 22:12:29 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-06-27 22:12:29 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 166 ms. Found 1 JPA repository interface.
+2026-06-27 22:12:29 INFO  o.s.cloud.context.scope.GenericScope - BeanFactory id=b460dc84-c70b-3fe3-87a6-6e4542061188
+2026-06-27 22:12:30 INFO  org.hibernate.orm.jpa - HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-06-27 22:12:30 INFO  org.hibernate.orm.core - HHH000001: Hibernate ORM core version 7.2.12.Final
+2026-06-27 22:12:31 INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-06-27 22:12:31 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-06-27 22:12:31 INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@1e987f59
+2026-06-27 22:12:31 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-06-27 22:12:31 WARN  org.hibernate.orm.core - HHH000511: The 5.5.5 version for [org.hibernate.dialect.MySQLDialect] is no longer supported, hence certain features may not work properly.The minimum supported version is 8.0.0. Check the community dialects project for available legacy versions.
+2026-06-27 22:12:31 WARN  org.hibernate.orm.deprecation - HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-06-27 22:12:31 INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/db_menu_test]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 5.5.5
+	Default catalog/schema: db_menu_test/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-06-27 22:12:32 INFO  org.hibernate.orm.core - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-06-27 22:12:32 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-06-27 22:12:32 WARN  o.s.b.j.a.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-06-27 22:12:33 INFO  o.s.c.n.e.c.DiscoveryClientOptionalArgsConfiguration - Eureka HTTP Client uses RestClient.
+2026-06-27 22:12:33 WARN  o.s.c.l.c.LoadBalancerCacheAutoConfiguration$LoadBalancerCaffeineWarnLogger - Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2026-06-27 22:12:33 INFO  o.s.c.n.eureka.InstanceInfoFactory - Setting initial instance status as: STARTING
+2026-06-27 22:12:33 INFO  c.netflix.discovery.DiscoveryClient - Initializing Eureka in region us-east-1
+2026-06-27 22:12:33 INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-06-27 22:12:33 INFO  c.netflix.discovery.DiscoveryClient - Disable delta property : false
+2026-06-27 22:12:33 INFO  c.netflix.discovery.DiscoveryClient - Single vip registry refresh property : null
+2026-06-27 22:12:33 INFO  c.netflix.discovery.DiscoveryClient - Force full registry fetch : false
+2026-06-27 22:12:33 INFO  c.netflix.discovery.DiscoveryClient - Application is null : false
+2026-06-27 22:12:33 INFO  c.netflix.discovery.DiscoveryClient - Registered Applications size is zero : true
+2026-06-27 22:12:33 INFO  c.netflix.discovery.DiscoveryClient - Application version is -1: true
+2026-06-27 22:12:33 INFO  c.netflix.discovery.DiscoveryClient - Getting all instance registry info from the eureka server
+2026-06-27 22:12:34 INFO  c.netflix.discovery.DiscoveryClient - The response status is 200
+2026-06-27 22:12:34 INFO  c.netflix.discovery.DiscoveryClient - Starting heartbeat executor: renew interval is: 30
+2026-06-27 22:12:34 INFO  c.n.discovery.InstanceInfoReplicator - InstanceInfoReplicator onDemand update allowed rate per min is 4
+2026-06-27 22:12:34 INFO  c.netflix.discovery.DiscoveryClient - Discovery Client initialized at timestamp 1782612754469 with initial instances count: 6
+2026-06-27 22:12:34 INFO  o.s.c.n.e.s.EurekaServiceRegistry - Registering application MS-MENU with eureka with status UP
+2026-06-27 22:12:34 INFO  c.netflix.discovery.DiscoveryClient - Saw local status change event StatusChangeEvent [timestamp=1782612754486, current=UP, previous=STARTING]
+2026-06-27 22:12:34 INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_MS-MENU/Carlos:ms-menu:8082: registering service...
+2026-06-27 22:12:34 INFO  c.R.Menu.service.PlatoServiceTest - Started PlatoServiceTest in 7.416 seconds (process running for 9.386)
+2026-06-27 22:12:34 INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_MS-MENU/Carlos:ms-menu:8082 - registration status: 204
+2026-06-27 22:12:34 WARN  c.R.Menu.Service.PlatoService - Eliminando plato platoId=1
+2026-06-27 22:12:34 INFO  c.R.Menu.Service.PlatoService - Plato eliminado platoId=1
+2026-06-27 22:12:34 INFO  o.s.c.n.e.s.EurekaServiceRegistry - Unregistering application MS-MENU with eureka with status DOWN
+2026-06-27 22:12:34 INFO  c.netflix.discovery.DiscoveryClient - Saw local status change event StatusChangeEvent [timestamp=1782612754718, current=DOWN, previous=UP]
+2026-06-27 22:12:34 INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_MS-MENU/Carlos:ms-menu:8082: registering service...
+2026-06-27 22:12:34 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-06-27 22:12:34 INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_MS-MENU/Carlos:ms-menu:8082 - registration status: 204
+2026-06-27 22:12:34 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-06-27 22:12:34 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-06-27 22:12:34 INFO  c.netflix.discovery.DiscoveryClient - Shutting down DiscoveryClient ...
+2026-06-27 22:12:37 INFO  c.netflix.discovery.DiscoveryClient - Unregistering ...
+2026-06-27 22:12:37 INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_MS-MENU/Carlos:ms-menu:8082 - deregister  status: 200
+2026-06-27 22:12:37 INFO  c.netflix.discovery.DiscoveryClient - Completed shut down of DiscoveryClient
+2026-06-27 23:21:55 INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 9.0.1.Final
+2026-06-27 23:21:55 INFO  c.R.Menu.MenuApplicationTests - Starting MenuApplicationTests using Java 21.0.8 with PID 31024 (started by ca202 in C:\Users\ca202\Desktop\microservicios\Menu)
+2026-06-27 23:21:55 INFO  c.R.Menu.MenuApplicationTests - The following 1 profile is active: "test"
+2026-06-27 23:21:57 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-06-27 23:21:57 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 210 ms. Found 1 JPA repository interface.
+2026-06-27 23:21:57 INFO  o.s.cloud.context.scope.GenericScope - BeanFactory id=b460dc84-c70b-3fe3-87a6-6e4542061188
+2026-06-27 23:21:58 INFO  org.hibernate.orm.jpa - HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-06-27 23:21:58 INFO  org.hibernate.orm.core - HHH000001: Hibernate ORM core version 7.2.12.Final
+2026-06-27 23:21:59 INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-06-27 23:21:59 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-06-27 23:21:59 INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@1885905b
+2026-06-27 23:21:59 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-06-27 23:21:59 WARN  org.hibernate.orm.core - HHH000511: The 5.5.5 version for [org.hibernate.dialect.MySQLDialect] is no longer supported, hence certain features may not work properly.The minimum supported version is 8.0.0. Check the community dialects project for available legacy versions.
+2026-06-27 23:21:59 WARN  org.hibernate.orm.deprecation - HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-06-27 23:21:59 INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/db_menu_test]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 5.5.5
+	Default catalog/schema: db_menu_test/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-06-27 23:22:00 INFO  org.hibernate.orm.core - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-06-27 23:22:01 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-06-27 23:22:01 INFO  o.s.d.j.r.q.QueryEnhancerFactories - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-06-27 23:22:01 WARN  o.s.b.j.a.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-06-27 23:22:02 INFO  o.s.c.n.e.c.DiscoveryClientOptionalArgsConfiguration - Eureka HTTP Client uses RestClient.
+2026-06-27 23:22:02 WARN  o.s.c.l.c.LoadBalancerCacheAutoConfiguration$LoadBalancerCaffeineWarnLogger - Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2026-06-27 23:22:02 INFO  o.s.c.n.eureka.InstanceInfoFactory - Setting initial instance status as: STARTING
+2026-06-27 23:22:02 INFO  c.netflix.discovery.DiscoveryClient - Initializing Eureka in region us-east-1
+2026-06-27 23:22:02 INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-06-27 23:22:02 INFO  c.netflix.discovery.DiscoveryClient - Disable delta property : false
+2026-06-27 23:22:02 INFO  c.netflix.discovery.DiscoveryClient - Single vip registry refresh property : null
+2026-06-27 23:22:02 INFO  c.netflix.discovery.DiscoveryClient - Force full registry fetch : false
+2026-06-27 23:22:02 INFO  c.netflix.discovery.DiscoveryClient - Application is null : false
+2026-06-27 23:22:02 INFO  c.netflix.discovery.DiscoveryClient - Registered Applications size is zero : true
+2026-06-27 23:22:02 INFO  c.netflix.discovery.DiscoveryClient - Application version is -1: true
+2026-06-27 23:22:02 INFO  c.netflix.discovery.DiscoveryClient - Getting all instance registry info from the eureka server
+2026-06-27 23:22:04 INFO  c.netflix.discovery.DiscoveryClient - The response status is 200
+2026-06-27 23:22:04 INFO  c.netflix.discovery.DiscoveryClient - Starting heartbeat executor: renew interval is: 30
+2026-06-27 23:22:04 INFO  c.n.discovery.InstanceInfoReplicator - InstanceInfoReplicator onDemand update allowed rate per min is 4
+2026-06-27 23:22:04 INFO  c.netflix.discovery.DiscoveryClient - Discovery Client initialized at timestamp 1782616924534 with initial instances count: 2
+2026-06-27 23:22:04 INFO  o.s.c.n.e.s.EurekaServiceRegistry - Registering application MS-MENU with eureka with status UP
+2026-06-27 23:22:04 INFO  c.netflix.discovery.DiscoveryClient - Saw local status change event StatusChangeEvent [timestamp=1782616924546, current=UP, previous=STARTING]
+2026-06-27 23:22:04 INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_MS-MENU/Carlos:ms-menu:8082: registering service...
+2026-06-27 23:22:04 INFO  c.R.Menu.MenuApplicationTests - Started MenuApplicationTests in 9.443 seconds (process running for 11.779)
+2026-06-27 23:22:04 INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_MS-MENU/Carlos:ms-menu:8082 - registration status: 204
+2026-06-27 23:22:06 INFO  o.s.t.c.s.AnnotationConfigContextLoaderUtils - Could not detect default configuration classes for test class [com.Restaurante.Menu.service.PlatoServiceTest]: PlatoServiceTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-06-27 23:22:06 INFO  o.s.b.t.c.SpringBootTestContextBootstrapper - Found @SpringBootConfiguration com.Restaurante.Menu.MenuApplication for test class com.Restaurante.Menu.service.PlatoServiceTest
+2026-06-27 23:22:06 INFO  o.s.t.c.s.AnnotationConfigContextLoaderUtils - Could not detect default configuration classes for test class [com.Restaurante.Menu.service.PlatoServiceTest]: PlatoServiceTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-06-27 23:22:06 INFO  o.s.b.t.c.SpringBootTestContextBootstrapper - Found @SpringBootConfiguration com.Restaurante.Menu.MenuApplication for test class com.Restaurante.Menu.service.PlatoServiceTest
+2026-06-27 23:22:06 INFO  o.s.c.n.e.s.EurekaServiceRegistry - Unregistering application MS-MENU with eureka with status DOWN
+2026-06-27 23:22:06 INFO  c.netflix.discovery.DiscoveryClient - Saw local status change event StatusChangeEvent [timestamp=1782616926801, current=DOWN, previous=UP]
+2026-06-27 23:22:06 INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_MS-MENU/Carlos:ms-menu:8082: registering service...
+2026-06-27 23:22:07 INFO  c.R.Menu.service.PlatoServiceTest - Starting PlatoServiceTest using Java 21.0.8 with PID 31024 (started by ca202 in C:\Users\ca202\Desktop\microservicios\Menu)
+2026-06-27 23:22:07 INFO  c.R.Menu.service.PlatoServiceTest - The following 1 profile is active: "test"
+2026-06-27 23:22:07 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-06-27 23:22:07 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 19 ms. Found 1 JPA repository interface.
+2026-06-27 23:22:07 INFO  o.s.cloud.context.scope.GenericScope - BeanFactory id=b460dc84-c70b-3fe3-87a6-6e4542061188
+2026-06-27 23:22:08 INFO  org.hibernate.orm.jpa - HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-06-27 23:22:08 INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-06-27 23:22:08 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Starting...
+2026-06-27 23:22:08 INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-2 - Added connection com.mysql.cj.jdbc.ConnectionImpl@5ac92082
+2026-06-27 23:22:08 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Start completed.
+2026-06-27 23:22:08 WARN  org.hibernate.orm.core - HHH000511: The 5.5.5 version for [org.hibernate.dialect.MySQLDialect] is no longer supported, hence certain features may not work properly.The minimum supported version is 8.0.0. Check the community dialects project for available legacy versions.
+2026-06-27 23:22:08 WARN  org.hibernate.orm.deprecation - HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-06-27 23:22:08 INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/db_menu_test]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 5.5.5
+	Default catalog/schema: db_menu_test/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-06-27 23:22:08 INFO  org.hibernate.orm.core - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-06-27 23:22:08 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-06-27 23:22:09 WARN  o.s.b.j.a.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-06-27 23:22:09 INFO  o.s.c.n.e.c.DiscoveryClientOptionalArgsConfiguration - Eureka HTTP Client uses RestClient.
+2026-06-27 23:22:09 WARN  o.s.c.l.c.LoadBalancerCacheAutoConfiguration$LoadBalancerCaffeineWarnLogger - Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2026-06-27 23:22:09 INFO  o.s.c.n.eureka.InstanceInfoFactory - Setting initial instance status as: STARTING
+2026-06-27 23:22:09 INFO  c.netflix.discovery.DiscoveryClient - Initializing Eureka in region us-east-1
+2026-06-27 23:22:09 INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-06-27 23:22:09 INFO  c.netflix.discovery.DiscoveryClient - Disable delta property : false
+2026-06-27 23:22:09 INFO  c.netflix.discovery.DiscoveryClient - Single vip registry refresh property : null
+2026-06-27 23:22:09 INFO  c.netflix.discovery.DiscoveryClient - Force full registry fetch : false
+2026-06-27 23:22:09 INFO  c.netflix.discovery.DiscoveryClient - Application is null : false
+2026-06-27 23:22:09 INFO  c.netflix.discovery.DiscoveryClient - Registered Applications size is zero : true
+2026-06-27 23:22:09 INFO  c.netflix.discovery.DiscoveryClient - Application version is -1: true
+2026-06-27 23:22:09 INFO  c.netflix.discovery.DiscoveryClient - Getting all instance registry info from the eureka server
+2026-06-27 23:22:09 INFO  c.netflix.discovery.DiscoveryClient - The response status is 200
+2026-06-27 23:22:09 INFO  c.netflix.discovery.DiscoveryClient - Starting heartbeat executor: renew interval is: 30
+2026-06-27 23:22:09 INFO  c.n.discovery.InstanceInfoReplicator - InstanceInfoReplicator onDemand update allowed rate per min is 4
+2026-06-27 23:22:09 INFO  c.netflix.discovery.DiscoveryClient - Discovery Client initialized at timestamp 1782616929688 with initial instances count: 2
+2026-06-27 23:22:09 INFO  o.s.c.n.e.s.EurekaServiceRegistry - Registering application MS-MENU with eureka with status UP
+2026-06-27 23:22:09 INFO  c.netflix.discovery.DiscoveryClient - Saw local status change event StatusChangeEvent [timestamp=1782616929695, current=UP, previous=STARTING]
+2026-06-27 23:22:09 INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_MS-MENU/Carlos:ms-menu:8082: registering service...
+2026-06-27 23:22:09 INFO  c.R.Menu.service.PlatoServiceTest - Started PlatoServiceTest in 2.908 seconds (process running for 16.934)
+2026-06-27 23:22:09 INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_MS-MENU/Carlos:ms-menu:8082 - registration status: 204
+2026-06-27 23:22:09 INFO  c.R.Menu.Service.PlatoService - Consultando todos los platos
+2026-06-27 23:22:09 INFO  c.R.Menu.Service.PlatoService - Registrando plato nombre=Completo Italiano
+2026-06-27 23:22:09 INFO  c.R.Menu.Service.PlatoService - Plato creado platoId=1 nombre=Completo Italiano
+2026-06-27 23:22:09 INFO  c.R.Menu.Service.PlatoService - Buscando plato platoId=1
+2026-06-27 23:22:10 WARN  c.R.Menu.Service.PlatoService - Eliminando plato platoId=1
+2026-06-27 23:22:10 INFO  c.R.Menu.Service.PlatoService - Plato eliminado platoId=1
+2026-06-27 23:22:10 INFO  o.s.c.n.e.s.EurekaServiceRegistry - Unregistering application MS-MENU with eureka with status DOWN
+2026-06-27 23:22:10 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-06-27 23:22:10 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-06-27 23:22:10 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-06-27 23:22:10 INFO  c.netflix.discovery.DiscoveryClient - Shutting down DiscoveryClient ...
+2026-06-27 23:22:13 INFO  c.netflix.discovery.DiscoveryClient - Unregistering ...
+2026-06-27 23:22:13 INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_MS-MENU/Carlos:ms-menu:8082 - deregister  status: 200
+2026-06-27 23:22:13 INFO  c.netflix.discovery.DiscoveryClient - Completed shut down of DiscoveryClient
+2026-06-27 23:22:13 INFO  o.s.c.n.e.s.EurekaServiceRegistry - Unregistering application MS-MENU with eureka with status DOWN
+2026-06-27 23:22:13 INFO  c.netflix.discovery.DiscoveryClient - Saw local status change event StatusChangeEvent [timestamp=1782616933261, current=DOWN, previous=UP]
+2026-06-27 23:22:13 INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_MS-MENU/Carlos:ms-menu:8082: registering service...
+2026-06-27 23:22:13 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-06-27 23:22:13 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Shutdown initiated...
+2026-06-27 23:22:13 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Shutdown completed.
+2026-06-27 23:22:13 INFO  c.netflix.discovery.DiscoveryClient - Shutting down DiscoveryClient ...
+2026-06-27 23:22:13 INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_MS-MENU/Carlos:ms-menu:8082 - registration status: 204
+2026-06-27 23:22:13 INFO  c.netflix.discovery.DiscoveryClient - Unregistering ...
+2026-06-27 23:22:13 INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_MS-MENU/Carlos:ms-menu:8082 - deregister  status: 200
+2026-06-27 23:22:13 INFO  c.netflix.discovery.DiscoveryClient - Completed shut down of DiscoveryClient

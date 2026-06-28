@@ -9,7 +9,8 @@ import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
 import java.util.List;
-
+@Service
+@Transactional
 public class ServiceDetallePedido {
     private static final Logger log =
             LoggerFactory.getLogger(ServiceDetallePedido.class);

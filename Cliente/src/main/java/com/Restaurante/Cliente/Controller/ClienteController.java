@@ -3,6 +3,7 @@ package com.Restaurante.Cliente.Controller;
 
 import com.Restaurante.Cliente.Model.Cliente;
 import com.Restaurante.Cliente.Service.ClienteService;
+import io.swagger.v3.oas.annotations.tags.Tag;
 import jakarta.validation.Valid;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.HttpStatus;
@@ -17,8 +18,8 @@ public class ClienteController {
 
     @Autowired
     private ClienteService clienteService;
-
     @GetMapping
+
     public ResponseEntity<List<Cliente>> listar() {
 
         List<Cliente> clientes = clienteService.findAll();
@@ -31,6 +32,7 @@ public class ClienteController {
     }
 
     @PostMapping
+
     public ResponseEntity<Cliente> guardar(@Valid @RequestBody Cliente cliente){
 
         Cliente nuevoCliente = clienteService.save(cliente);

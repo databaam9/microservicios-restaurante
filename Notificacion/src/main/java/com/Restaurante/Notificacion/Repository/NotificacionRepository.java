@@ -7,7 +7,7 @@ import org.springframework.data.repository.query.Param;
 
 import java.util.List;
 
-public interface NotificacionRepository extends JpaRepository<Notificacion, Long> {
+public interface NotificacionRepository extends JpaRepository<Notificacion, Integer> {
     @Query("select n FROM Notificacion n where n.destinatario=:destinatario ")
     List<Notificacion> buscarPorDestinatario(@Param("destinatario")String destinatario);
     @Query(value = "SELECT * from notificacion where  = :notificacionId", nativeQuery = true)

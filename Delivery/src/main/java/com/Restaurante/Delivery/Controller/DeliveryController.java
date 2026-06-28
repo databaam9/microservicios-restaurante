@@ -60,7 +60,7 @@ public class DeliveryController {
     }
 
     @DeleteMapping("/{id}")
-    public ResponseEntity<?> eliminar(@PathVariable long id) {
+    public ResponseEntity<?> eliminar(@PathVariable Integer id) {
         try {
             deliveryService.delete(id);
             return ResponseEntity.noContent().build();
