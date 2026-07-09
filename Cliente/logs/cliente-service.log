@@ -30334,3 +30334,253 @@ com.netflix.discovery.shared.transport.TransportException: Cannot execute reques
 2026-06-27 23:20:33 INFO  c.netflix.discovery.DiscoveryClient - Unregistering ...
 2026-06-27 23:20:33 INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_MS-CLIENTE/Carlos:MS-CLIENTE:8081 - deregister  status: 200
 2026-06-27 23:20:33 INFO  c.netflix.discovery.DiscoveryClient - Completed shut down of DiscoveryClient
+2026-07-07 20:28:17 INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 9.0.1.Final
+2026-07-07 20:28:17 INFO  c.R.C.Service.ClienteServiceTest - Starting ClienteServiceTest using Java 26.0.1 with PID 14972 (started by ca202 in C:\Users\ca202\Desktop\microservicios\Cliente)
+2026-07-07 20:28:17 INFO  c.R.C.Service.ClienteServiceTest - The following 1 profile is active: "dev"
+2026-07-07 20:28:18 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-07-07 20:28:19 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 173 ms. Found 1 JPA repository interface.
+2026-07-07 20:28:19 INFO  o.s.cloud.context.scope.GenericScope - BeanFactory id=27ae7323-36ee-3ec3-858f-31f79d541d4c
+2026-07-07 20:28:21 INFO  org.hibernate.orm.jpa - HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-07-07 20:28:21 INFO  org.hibernate.orm.core - HHH000001: Hibernate ORM core version 7.2.12.Final
+2026-07-07 20:28:21 INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-07-07 20:28:21 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-07-07 20:28:21 INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@5d50e7f6
+2026-07-07 20:28:21 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-07-07 20:28:21 WARN  org.hibernate.orm.core - HHH000511: The 5.5.5 version for [org.hibernate.dialect.MySQLDialect] is no longer supported, hence certain features may not work properly.The minimum supported version is 8.0.0. Check the community dialects project for available legacy versions.
+2026-07-07 20:28:21 WARN  org.hibernate.orm.deprecation - HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-07-07 20:28:21 INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/db_cliente_dev]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 5.5.5
+	Default catalog/schema: db_cliente_dev/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-07-07 20:28:22 INFO  org.hibernate.orm.core - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-07-07 20:28:22 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-07-07 20:28:23 WARN  o.s.b.j.a.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-07-07 20:28:23 INFO  o.s.c.n.e.c.DiscoveryClientOptionalArgsConfiguration - Eureka HTTP Client uses RestClient.
+2026-07-07 20:28:24 WARN  o.s.c.l.c.LoadBalancerCacheAutoConfiguration$LoadBalancerCaffeineWarnLogger - Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2026-07-07 20:28:24 INFO  o.s.c.n.eureka.InstanceInfoFactory - Setting initial instance status as: STARTING
+2026-07-07 20:28:24 INFO  c.netflix.discovery.DiscoveryClient - Initializing Eureka in region us-east-1
+2026-07-07 20:28:24 INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-07-07 20:28:24 INFO  c.netflix.discovery.DiscoveryClient - Disable delta property : false
+2026-07-07 20:28:24 INFO  c.netflix.discovery.DiscoveryClient - Single vip registry refresh property : null
+2026-07-07 20:28:24 INFO  c.netflix.discovery.DiscoveryClient - Force full registry fetch : false
+2026-07-07 20:28:24 INFO  c.netflix.discovery.DiscoveryClient - Application is null : false
+2026-07-07 20:28:24 INFO  c.netflix.discovery.DiscoveryClient - Registered Applications size is zero : true
+2026-07-07 20:28:24 INFO  c.netflix.discovery.DiscoveryClient - Application version is -1: true
+2026-07-07 20:28:24 INFO  c.netflix.discovery.DiscoveryClient - Getting all instance registry info from the eureka server
+2026-07-07 20:28:24 INFO  c.netflix.discovery.DiscoveryClient - The response status is 200
+2026-07-07 20:28:24 INFO  c.netflix.discovery.DiscoveryClient - Starting heartbeat executor: renew interval is: 30
+2026-07-07 20:28:24 INFO  c.n.discovery.InstanceInfoReplicator - InstanceInfoReplicator onDemand update allowed rate per min is 4
+2026-07-07 20:28:24 INFO  c.netflix.discovery.DiscoveryClient - Discovery Client initialized at timestamp 1783470504583 with initial instances count: 7
+2026-07-07 20:28:24 INFO  o.s.c.n.e.s.EurekaServiceRegistry - Registering application MS-CLIENTE with eureka with status UP
+2026-07-07 20:28:24 INFO  c.netflix.discovery.DiscoveryClient - Saw local status change event StatusChangeEvent [timestamp=1783470504594, current=UP, previous=STARTING]
+2026-07-07 20:28:24 INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_MS-CLIENTE/Carlos:MS-CLIENTE:8081: registering service...
+2026-07-07 20:28:24 INFO  c.R.C.Service.ClienteServiceTest - Started ClienteServiceTest in 7.87 seconds (process running for 9.991)
+2026-07-07 20:28:24 INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_MS-CLIENTE/Carlos:MS-CLIENTE:8081 - registration status: 204
+2026-07-07 20:28:24 INFO  c.R.Cliente.Service.ClienteService - Consultando todos los clientes
+2026-07-07 20:28:24 INFO  o.s.c.n.e.s.EurekaServiceRegistry - Unregistering application MS-CLIENTE with eureka with status DOWN
+2026-07-07 20:28:24 INFO  c.netflix.discovery.DiscoveryClient - Saw local status change event StatusChangeEvent [timestamp=1783470504726, current=DOWN, previous=UP]
+2026-07-07 20:28:24 INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_MS-CLIENTE/Carlos:MS-CLIENTE:8081: registering service...
+2026-07-07 20:28:24 INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_MS-CLIENTE/Carlos:MS-CLIENTE:8081 - registration status: 204
+2026-07-07 20:28:24 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-07-07 20:28:24 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-07-07 20:28:24 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-07-07 20:28:24 INFO  c.netflix.discovery.DiscoveryClient - Shutting down DiscoveryClient ...
+2026-07-07 20:28:27 INFO  c.netflix.discovery.DiscoveryClient - Unregistering ...
+2026-07-07 20:28:27 INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_MS-CLIENTE/Carlos:MS-CLIENTE:8081 - deregister  status: 200
+2026-07-07 20:28:27 INFO  c.netflix.discovery.DiscoveryClient - Completed shut down of DiscoveryClient
+2026-07-07 20:28:35 INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 9.0.1.Final
+2026-07-07 20:28:36 INFO  c.R.C.Service.ClienteServiceTest - Starting ClienteServiceTest using Java 26.0.1 with PID 5208 (started by ca202 in C:\Users\ca202\Desktop\microservicios\Cliente)
+2026-07-07 20:28:36 INFO  c.R.C.Service.ClienteServiceTest - The following 1 profile is active: "dev"
+2026-07-07 20:28:36 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-07-07 20:28:37 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 142 ms. Found 1 JPA repository interface.
+2026-07-07 20:28:37 INFO  o.s.cloud.context.scope.GenericScope - BeanFactory id=27ae7323-36ee-3ec3-858f-31f79d541d4c
+2026-07-07 20:28:38 INFO  org.hibernate.orm.jpa - HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-07-07 20:28:38 INFO  org.hibernate.orm.core - HHH000001: Hibernate ORM core version 7.2.12.Final
+2026-07-07 20:28:39 INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-07-07 20:28:39 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-07-07 20:28:39 INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@72155315
+2026-07-07 20:28:39 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-07-07 20:28:39 WARN  org.hibernate.orm.core - HHH000511: The 5.5.5 version for [org.hibernate.dialect.MySQLDialect] is no longer supported, hence certain features may not work properly.The minimum supported version is 8.0.0. Check the community dialects project for available legacy versions.
+2026-07-07 20:28:39 WARN  org.hibernate.orm.deprecation - HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-07-07 20:28:39 INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/db_cliente_dev]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 5.5.5
+	Default catalog/schema: db_cliente_dev/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-07-07 20:28:40 INFO  org.hibernate.orm.core - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-07-07 20:28:40 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-07-07 20:28:40 WARN  o.s.b.j.a.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-07-07 20:28:41 INFO  o.s.c.n.e.c.DiscoveryClientOptionalArgsConfiguration - Eureka HTTP Client uses RestClient.
+2026-07-07 20:28:41 WARN  o.s.c.l.c.LoadBalancerCacheAutoConfiguration$LoadBalancerCaffeineWarnLogger - Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2026-07-07 20:28:41 INFO  o.s.c.n.eureka.InstanceInfoFactory - Setting initial instance status as: STARTING
+2026-07-07 20:28:41 INFO  c.netflix.discovery.DiscoveryClient - Initializing Eureka in region us-east-1
+2026-07-07 20:28:41 INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-07-07 20:28:41 INFO  c.netflix.discovery.DiscoveryClient - Disable delta property : false
+2026-07-07 20:28:41 INFO  c.netflix.discovery.DiscoveryClient - Single vip registry refresh property : null
+2026-07-07 20:28:41 INFO  c.netflix.discovery.DiscoveryClient - Force full registry fetch : false
+2026-07-07 20:28:41 INFO  c.netflix.discovery.DiscoveryClient - Application is null : false
+2026-07-07 20:28:41 INFO  c.netflix.discovery.DiscoveryClient - Registered Applications size is zero : true
+2026-07-07 20:28:41 INFO  c.netflix.discovery.DiscoveryClient - Application version is -1: true
+2026-07-07 20:28:41 INFO  c.netflix.discovery.DiscoveryClient - Getting all instance registry info from the eureka server
+2026-07-07 20:28:42 INFO  c.netflix.discovery.DiscoveryClient - The response status is 200
+2026-07-07 20:28:42 INFO  c.netflix.discovery.DiscoveryClient - Starting heartbeat executor: renew interval is: 30
+2026-07-07 20:28:42 INFO  c.n.discovery.InstanceInfoReplicator - InstanceInfoReplicator onDemand update allowed rate per min is 4
+2026-07-07 20:28:42 INFO  c.netflix.discovery.DiscoveryClient - Discovery Client initialized at timestamp 1783470522119 with initial instances count: 6
+2026-07-07 20:28:42 INFO  o.s.c.n.e.s.EurekaServiceRegistry - Registering application MS-CLIENTE with eureka with status UP
+2026-07-07 20:28:42 INFO  c.netflix.discovery.DiscoveryClient - Saw local status change event StatusChangeEvent [timestamp=1783470522125, current=UP, previous=STARTING]
+2026-07-07 20:28:42 INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_MS-CLIENTE/Carlos:MS-CLIENTE:8081: registering service...
+2026-07-07 20:28:42 INFO  c.R.C.Service.ClienteServiceTest - Started ClienteServiceTest in 6.611 seconds (process running for 8.262)
+2026-07-07 20:28:42 INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_MS-CLIENTE/Carlos:MS-CLIENTE:8081 - registration status: 204
+2026-07-07 20:28:42 INFO  c.R.Cliente.Service.ClienteService - Buscando cliente clienteId=1
+2026-07-07 20:28:42 INFO  o.s.c.n.e.s.EurekaServiceRegistry - Unregistering application MS-CLIENTE with eureka with status DOWN
+2026-07-07 20:28:42 INFO  c.netflix.discovery.DiscoveryClient - Saw local status change event StatusChangeEvent [timestamp=1783470522245, current=DOWN, previous=UP]
+2026-07-07 20:28:42 INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_MS-CLIENTE/Carlos:MS-CLIENTE:8081: registering service...
+2026-07-07 20:28:42 INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_MS-CLIENTE/Carlos:MS-CLIENTE:8081 - registration status: 204
+2026-07-07 20:28:42 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-07-07 20:28:42 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-07-07 20:28:42 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-07-07 20:28:42 INFO  c.netflix.discovery.DiscoveryClient - Shutting down DiscoveryClient ...
+2026-07-07 20:28:45 INFO  c.netflix.discovery.DiscoveryClient - Unregistering ...
+2026-07-07 20:28:45 INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_MS-CLIENTE/Carlos:MS-CLIENTE:8081 - deregister  status: 200
+2026-07-07 20:28:45 INFO  c.netflix.discovery.DiscoveryClient - Completed shut down of DiscoveryClient
+2026-07-07 20:28:51 INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 9.0.1.Final
+2026-07-07 20:28:51 INFO  c.R.C.Service.ClienteServiceTest - Starting ClienteServiceTest using Java 26.0.1 with PID 3328 (started by ca202 in C:\Users\ca202\Desktop\microservicios\Cliente)
+2026-07-07 20:28:51 INFO  c.R.C.Service.ClienteServiceTest - The following 1 profile is active: "dev"
+2026-07-07 20:28:52 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-07-07 20:28:52 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 110 ms. Found 1 JPA repository interface.
+2026-07-07 20:28:53 INFO  o.s.cloud.context.scope.GenericScope - BeanFactory id=27ae7323-36ee-3ec3-858f-31f79d541d4c
+2026-07-07 20:28:54 INFO  org.hibernate.orm.jpa - HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-07-07 20:28:54 INFO  org.hibernate.orm.core - HHH000001: Hibernate ORM core version 7.2.12.Final
+2026-07-07 20:28:54 INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-07-07 20:28:54 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-07-07 20:28:54 INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@72155315
+2026-07-07 20:28:54 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-07-07 20:28:54 WARN  org.hibernate.orm.core - HHH000511: The 5.5.5 version for [org.hibernate.dialect.MySQLDialect] is no longer supported, hence certain features may not work properly.The minimum supported version is 8.0.0. Check the community dialects project for available legacy versions.
+2026-07-07 20:28:54 WARN  org.hibernate.orm.deprecation - HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-07-07 20:28:54 INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/db_cliente_dev]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 5.5.5
+	Default catalog/schema: db_cliente_dev/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-07-07 20:28:55 INFO  org.hibernate.orm.core - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-07-07 20:28:55 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-07-07 20:28:56 WARN  o.s.b.j.a.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-07-07 20:28:56 INFO  o.s.c.n.e.c.DiscoveryClientOptionalArgsConfiguration - Eureka HTTP Client uses RestClient.
+2026-07-07 20:28:57 WARN  o.s.c.l.c.LoadBalancerCacheAutoConfiguration$LoadBalancerCaffeineWarnLogger - Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2026-07-07 20:28:57 INFO  o.s.c.n.eureka.InstanceInfoFactory - Setting initial instance status as: STARTING
+2026-07-07 20:28:57 INFO  c.netflix.discovery.DiscoveryClient - Initializing Eureka in region us-east-1
+2026-07-07 20:28:57 INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-07-07 20:28:57 INFO  c.netflix.discovery.DiscoveryClient - Disable delta property : false
+2026-07-07 20:28:57 INFO  c.netflix.discovery.DiscoveryClient - Single vip registry refresh property : null
+2026-07-07 20:28:57 INFO  c.netflix.discovery.DiscoveryClient - Force full registry fetch : false
+2026-07-07 20:28:57 INFO  c.netflix.discovery.DiscoveryClient - Application is null : false
+2026-07-07 20:28:57 INFO  c.netflix.discovery.DiscoveryClient - Registered Applications size is zero : true
+2026-07-07 20:28:57 INFO  c.netflix.discovery.DiscoveryClient - Application version is -1: true
+2026-07-07 20:28:57 INFO  c.netflix.discovery.DiscoveryClient - Getting all instance registry info from the eureka server
+2026-07-07 20:28:57 INFO  c.netflix.discovery.DiscoveryClient - The response status is 200
+2026-07-07 20:28:57 INFO  c.netflix.discovery.DiscoveryClient - Starting heartbeat executor: renew interval is: 30
+2026-07-07 20:28:57 INFO  c.n.discovery.InstanceInfoReplicator - InstanceInfoReplicator onDemand update allowed rate per min is 4
+2026-07-07 20:28:57 INFO  c.netflix.discovery.DiscoveryClient - Discovery Client initialized at timestamp 1783470537670 with initial instances count: 6
+2026-07-07 20:28:57 INFO  o.s.c.n.e.s.EurekaServiceRegistry - Registering application MS-CLIENTE with eureka with status UP
+2026-07-07 20:28:57 INFO  c.netflix.discovery.DiscoveryClient - Saw local status change event StatusChangeEvent [timestamp=1783470537678, current=UP, previous=STARTING]
+2026-07-07 20:28:57 INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_MS-CLIENTE/Carlos:MS-CLIENTE:8081: registering service...
+2026-07-07 20:28:57 INFO  c.R.C.Service.ClienteServiceTest - Started ClienteServiceTest in 6.443 seconds (process running for 7.987)
+2026-07-07 20:28:57 INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_MS-CLIENTE/Carlos:MS-CLIENTE:8081 - registration status: 204
+2026-07-07 20:28:57 INFO  c.R.Cliente.Service.ClienteService - Registrando cliente nombre=Juan Perez
+2026-07-07 20:28:57 INFO  c.R.Cliente.Service.ClienteService - Cliente creado clienteId=1 nombre=Juan Perez
+2026-07-07 20:28:57 INFO  o.s.c.n.e.s.EurekaServiceRegistry - Unregistering application MS-CLIENTE with eureka with status DOWN
+2026-07-07 20:28:57 INFO  c.netflix.discovery.DiscoveryClient - Saw local status change event StatusChangeEvent [timestamp=1783470537825, current=DOWN, previous=UP]
+2026-07-07 20:28:57 INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_MS-CLIENTE/Carlos:MS-CLIENTE:8081: registering service...
+2026-07-07 20:28:57 INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_MS-CLIENTE/Carlos:MS-CLIENTE:8081 - registration status: 204
+2026-07-07 20:28:57 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-07-07 20:28:57 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-07-07 20:28:57 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-07-07 20:28:57 INFO  c.netflix.discovery.DiscoveryClient - Shutting down DiscoveryClient ...
+2026-07-07 20:29:00 INFO  c.netflix.discovery.DiscoveryClient - Unregistering ...
+2026-07-07 20:29:00 INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_MS-CLIENTE/Carlos:MS-CLIENTE:8081 - deregister  status: 200
+2026-07-07 20:29:00 INFO  c.netflix.discovery.DiscoveryClient - Completed shut down of DiscoveryClient
+2026-07-07 20:29:05 INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 9.0.1.Final
+2026-07-07 20:29:05 INFO  c.R.C.Service.ClienteServiceTest - Starting ClienteServiceTest using Java 26.0.1 with PID 4048 (started by ca202 in C:\Users\ca202\Desktop\microservicios\Cliente)
+2026-07-07 20:29:05 INFO  c.R.C.Service.ClienteServiceTest - The following 1 profile is active: "dev"
+2026-07-07 20:29:06 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-07-07 20:29:06 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 144 ms. Found 1 JPA repository interface.
+2026-07-07 20:29:07 INFO  o.s.cloud.context.scope.GenericScope - BeanFactory id=27ae7323-36ee-3ec3-858f-31f79d541d4c
+2026-07-07 20:29:08 INFO  org.hibernate.orm.jpa - HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-07-07 20:29:08 INFO  org.hibernate.orm.core - HHH000001: Hibernate ORM core version 7.2.12.Final
+2026-07-07 20:29:08 INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-07-07 20:29:08 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-07-07 20:29:08 INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@48e3017a
+2026-07-07 20:29:08 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-07-07 20:29:09 WARN  org.hibernate.orm.core - HHH000511: The 5.5.5 version for [org.hibernate.dialect.MySQLDialect] is no longer supported, hence certain features may not work properly.The minimum supported version is 8.0.0. Check the community dialects project for available legacy versions.
+2026-07-07 20:29:09 WARN  org.hibernate.orm.deprecation - HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-07-07 20:29:09 INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/db_cliente_dev]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 5.5.5
+	Default catalog/schema: db_cliente_dev/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-07-07 20:29:09 INFO  org.hibernate.orm.core - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-07-07 20:29:09 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-07-07 20:29:10 WARN  o.s.b.j.a.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-07-07 20:29:11 INFO  o.s.c.n.e.c.DiscoveryClientOptionalArgsConfiguration - Eureka HTTP Client uses RestClient.
+2026-07-07 20:29:11 WARN  o.s.c.l.c.LoadBalancerCacheAutoConfiguration$LoadBalancerCaffeineWarnLogger - Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2026-07-07 20:29:11 INFO  o.s.c.n.eureka.InstanceInfoFactory - Setting initial instance status as: STARTING
+2026-07-07 20:29:11 INFO  c.netflix.discovery.DiscoveryClient - Initializing Eureka in region us-east-1
+2026-07-07 20:29:11 INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-07-07 20:29:11 INFO  c.netflix.discovery.DiscoveryClient - Disable delta property : false
+2026-07-07 20:29:11 INFO  c.netflix.discovery.DiscoveryClient - Single vip registry refresh property : null
+2026-07-07 20:29:11 INFO  c.netflix.discovery.DiscoveryClient - Force full registry fetch : false
+2026-07-07 20:29:11 INFO  c.netflix.discovery.DiscoveryClient - Application is null : false
+2026-07-07 20:29:11 INFO  c.netflix.discovery.DiscoveryClient - Registered Applications size is zero : true
+2026-07-07 20:29:11 INFO  c.netflix.discovery.DiscoveryClient - Application version is -1: true
+2026-07-07 20:29:11 INFO  c.netflix.discovery.DiscoveryClient - Getting all instance registry info from the eureka server
+2026-07-07 20:29:11 INFO  c.netflix.discovery.DiscoveryClient - The response status is 200
+2026-07-07 20:29:11 INFO  c.netflix.discovery.DiscoveryClient - Starting heartbeat executor: renew interval is: 30
+2026-07-07 20:29:11 INFO  c.n.discovery.InstanceInfoReplicator - InstanceInfoReplicator onDemand update allowed rate per min is 4
+2026-07-07 20:29:11 INFO  c.netflix.discovery.DiscoveryClient - Discovery Client initialized at timestamp 1783470551796 with initial instances count: 7
+2026-07-07 20:29:11 INFO  o.s.c.n.e.s.EurekaServiceRegistry - Registering application MS-CLIENTE with eureka with status UP
+2026-07-07 20:29:11 INFO  c.netflix.discovery.DiscoveryClient - Saw local status change event StatusChangeEvent [timestamp=1783470551806, current=UP, previous=STARTING]
+2026-07-07 20:29:11 INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_MS-CLIENTE/Carlos:MS-CLIENTE:8081: registering service...
+2026-07-07 20:29:11 INFO  c.R.C.Service.ClienteServiceTest - Started ClienteServiceTest in 6.548 seconds (process running for 8.319)
+2026-07-07 20:29:11 INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_MS-CLIENTE/Carlos:MS-CLIENTE:8081 - registration status: 204
+2026-07-07 20:29:11 WARN  c.R.Cliente.Service.ClienteService - Eliminando cliente clienteId=1
+2026-07-07 20:29:11 INFO  c.R.Cliente.Service.ClienteService - Cliente eliminado clienteId=1
+2026-07-07 20:29:11 INFO  o.s.c.n.e.s.EurekaServiceRegistry - Unregistering application MS-CLIENTE with eureka with status DOWN
+2026-07-07 20:29:11 INFO  c.netflix.discovery.DiscoveryClient - Saw local status change event StatusChangeEvent [timestamp=1783470551981, current=DOWN, previous=UP]
+2026-07-07 20:29:11 INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_MS-CLIENTE/Carlos:MS-CLIENTE:8081: registering service...
+2026-07-07 20:29:11 INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_MS-CLIENTE/Carlos:MS-CLIENTE:8081 - registration status: 204
+2026-07-07 20:29:11 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-07-07 20:29:11 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-07-07 20:29:12 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-07-07 20:29:12 INFO  c.netflix.discovery.DiscoveryClient - Shutting down DiscoveryClient ...
+2026-07-07 20:29:15 INFO  c.netflix.discovery.DiscoveryClient - Unregistering ...
+2026-07-07 20:29:15 INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_MS-CLIENTE/Carlos:MS-CLIENTE:8081 - deregister  status: 200
+2026-07-07 20:29:15 INFO  c.netflix.discovery.DiscoveryClient - Completed shut down of DiscoveryClient
